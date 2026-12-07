@@ -4,10 +4,13 @@ This repository contains the experiments presented in the Woodelf papers, along 
 
 ### Included Experiments
 
-* Experiments with the Woodelf algorithm from the paper 
-“From Decision Trees to Boolean Logic: A Fast and Unified SHAP Algorithm” published at AAAI-26. 
+* Experiments with the Woodelf algorithm from the paper “From Decision Trees to Boolean Logic: A Fast and Unified SHAP Algorithm” published at AAAI-26. 
   Processing [link](https://ojs.aaai.org/index.php/AAAI/article/view/39630), arXiv [link](https://arxiv.org/abs/2511.09376)  (full version).
+* Experiments with the Woodelf++ from the paper "A Fast and Unified Partial Dependence Plot Algorithm" published at IJCAI 2026. 
+  Processing [link](https://ijcai.org/proceedings/2026/562), arXiv [link](https://arxiv.org/abs/2605.14578)  (full version).
 * Experiments with the Woodelf and WoodelfHD algorithms from the paper "WOODELF-HD: Efficient Background SHAP for High-Depth Decision Trees". See in arXiv: [link](https://arxiv.org/abs/2604.10569).
+* Experiments with the TreeSweeper algorithm from the paper "TreeSweeper: Expected Permutation Feature Importance for Decision Tree Ensembles", accepted to AAAI27. 
+  Visit the TreeSweeper GitHub package [here](https://github.com/ron-wettenstein/TreeSweeper)
 
 ### Reproducibility
 
@@ -21,3 +24,5 @@ We also published a Python package containing our latest code:
 Install it using:
 ```bash
 pip install woodelf_explainer
+```
+
